@@ -1,10 +1,9 @@
 // הכרטיס הלבן: כותרת, תיאור וכפתור כניסה
 export default function HeroCard({ onEnter }) {
   return (
-    <section className="flex flex-col justify-between rounded-3xl bg-white p-10 lg:p-12">
+    <section className="flex flex-col justify-between rounded-3xl bg-white p-7 sm:p-10 lg:p-12">
       <div>
-        <p className="text-xl font-bold text-green-600">ברוכים הבאים</p>
-        <h1 className="mt-5 text-5xl font-black leading-tight text-slate-900 lg:text-6xl">
+        <h1 className="text-4xl font-black leading-tight text-slate-900 sm:text-5xl lg:text-6xl">
           מוצאים חנייה
           <br />
           פנויה, מיד.

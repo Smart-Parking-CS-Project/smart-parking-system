@@ -1,7 +1,7 @@
-// כותרת עליונה: לוגו + תגית סטטוס חיישנים
+// כותרת עליונה: לוגו
 export default function Header() {
   return (
-    <header className="flex items-center justify-between">
+    <header className="flex">
       <div dir="ltr" className="text-3xl font-black text-slate-900">
         SmartPark
         <span className="relative">
@@ -10,11 +10,6 @@ export default function Header() {
         </span>
         ng
       </div>
-
-      <span className="flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-1.5 text-sm text-slate-600">
-        <span className="h-2 w-2 rounded-full bg-green-500" />
-        חיישנים מחוברים
-      </span>
     </header>
   )
 }
